@@ -1,0 +1,5 @@
+id,action,protocol,source,destination,port
+10,allow,tcp,any,192.168.40.10/32,443
+20,allow,tcp,192.168.20.0/24,192.168.40.10/32,22
+30,allow,udp,192.168.0.0/16,192.168.20.2/32,53
+99,deny,any,any,any,any
